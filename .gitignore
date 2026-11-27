@@ -1,0 +1,12 @@
+*.ourrings
+private-transfer/
+assets/bundled-album/*
+!assets/bundled-album/manifest.js
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.heif
+node_modules/
+.DS_Store
+Thumbs.db
